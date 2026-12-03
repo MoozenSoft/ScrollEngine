@@ -1,0 +1,14 @@
+{
+  "name": "ScrollEngine.Tests.EditMode",
+  "rootNamespace": "ScrollEngine.Tests.EditMode",
+  "references": [
+    "ScrollEngine",
+    "ScrollEngine.Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

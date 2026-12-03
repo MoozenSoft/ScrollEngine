@@ -1,0 +1,10 @@
+{
+  "name": "ScrollEngine.Editor",
+  "rootNamespace": "ScrollEngine.Editor",
+  "references": [
+    "ScrollEngine"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

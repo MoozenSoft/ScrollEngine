@@ -1,0 +1,10 @@
+{
+  "name": "ScrollEngine.Tests.PlayMode",
+  "rootNamespace": "ScrollEngine.Tests.PlayMode",
+  "references": [
+    "ScrollEngine"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

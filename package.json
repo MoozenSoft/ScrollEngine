@@ -1,0 +1,11 @@
+{
+  "name": "com.moozensoft.scrollengine",
+  "version": "0.1.0",
+  "displayName": "ScrollEngine",
+  "description": "Reusable foundation for side-scrolling game development.",
+  "unity": "6000.3",
+  "license": "MIT",
+  "author": {
+    "name": "MoozenSoft"
+  }
+}
